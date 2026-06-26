@@ -1,0 +1,73 @@
+.SignForming {
+    background-image: url(../../assets/signUpBackground.png);
+    background-size: 2000px;
+    height: 94dvh;
+    background-position-y: -25px;
+    display: flex;
+    align-items: center;
+    animation: imageAnim infinite 7s linear;
+    background-repeat: no-repeat;
+}
+
+.formInf {
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+    max-width: 880px;
+    backdrop-filter: blur(15px);
+    /* border: solid white 1px; */
+    height: 720px;
+    animation-name: formBorderAnim;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    justify-content: center;
+    border-radius: 8px;
+    backdrop-filter: blur(6px);
+    font-size: 24px;
+    border: solid white 2px;
+    margin-left: 160px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.formChildAction {
+    display: flex;
+    position: relative;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.formChildAction>button {
+    font-size: 19px;
+    padding: 5px 30px;
+    background: rgb(0, 0, 0);
+    color: white;
+    border-radius: 23px;
+    border: none;
+}
+
+.formChildAction>input {
+    width: 70%;
+    padding: 10px;
+    transition: 0.35s;
+    border: solid rgba(128, 128, 128, 0.551) 2px;
+    border-radius: 8px;
+    background: none;
+    height: 40px;
+}
+
+.formChildAction>input:focus {
+    background: white;
+    outline: none;
+}
+
+@keyframes imageAnim {
+    10% {
+        background-position-y: -30px;
+        background-position-x: 10px;
+    }
+
+    50% {
+        background-position-y: -70px;
+        background-position-x: -10px;
+    }
+}

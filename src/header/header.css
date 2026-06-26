@@ -1,0 +1,66 @@
+header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.greyDot {
+    padding: 18px;
+    background-color: #C4C4C4;
+    border-radius: 50%;
+}
+
+.headerActions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+}
+
+.headerActions>input {
+    width: 120px;
+    outline: none;
+    padding: 4px 8px;
+    background: none;
+    border: solid grey 2px;
+    user-select: none;
+    transition: 0.26s;
+    border-radius: 20px;
+}
+.headerActions>input::placeholder{
+    color: grey;
+}
+.headerActions>input:focus{
+    background-color: rgba(0, 153, 255, 0.369);
+    filter: drop-shadow(0px 0px 12px rgb(0, 179, 255));
+}
+.headerActions>select{
+    background: none;
+    border: none;
+    display: flex;
+    cursor: pointer;
+}
+.logInBtn{
+    background: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 17px;
+    padding: 5px 20px;
+    border: solid black 1px;
+    cursor: pointer;
+    border-radius: 7px;
+}
+
+.signUpBtn{
+    cursor: pointer;
+    background: black;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 17px;
+    padding: 5px 20px;
+    border: solid black 1px;
+    border-radius: 7px;
+}
+.searchIcon{
+    position: absolute;
+    left: 90px;
+    font-size: 20px;
+}
